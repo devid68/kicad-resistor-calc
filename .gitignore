@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Output del pacchetto PCM (rigenerabile con pcm/build_pcm.py)
+pcm/build/
+pcm/dist/
+
+# Cache/editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

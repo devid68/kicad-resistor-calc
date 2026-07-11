@@ -1,0 +1,6 @@
+# Nessuna dipendenza esterna.
+#
+# La calcolatrice usa solo la libreria standard di Python (incluso Tkinter
+# per la GUI) e non si collega all'API IPC di KiCad, perché non legge né
+# modifica il circuito stampato. KiCad creerà comunque un ambiente
+# virtuale per il plugin: resterà minimale.

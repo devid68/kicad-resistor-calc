@@ -1,0 +1,21 @@
+{
+    "$schema": "https://go.kicad.org/api/schemas/v1",
+    "identifier": "com.spagni.resistor-calc",
+    "name": "Resistor Combination Calculator",
+    "description": "Trova combinazioni di 2, 3 o 4 resistenze standard (serie E6..E96) in serie o in parallelo per approssimare un valore desiderato, e segnala se il valore e' gia' un valore standard di una serie E.",
+    "runtime": {
+        "type": "python"
+    },
+    "actions": [
+        {
+            "identifier": "open_calculator",
+            "name": "Resistor Calculator",
+            "description": "Apre la calcolatrice di combinazioni di resistenze.",
+            "entrypoint": "ipc_entry.py",
+            "show-button": true,
+            "scopes": ["schematic", "pcb"],
+            "icons-light": ["resources/icon-light.png"],
+            "icons-dark": ["resources/icon-dark.png"]
+        }
+    ]
+}
